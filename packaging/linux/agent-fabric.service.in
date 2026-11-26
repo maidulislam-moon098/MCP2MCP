@@ -1,0 +1,22 @@
+# systemd --user unit template for the mcp2mcp background service.
+#
+# @FABRIC@ is replaced with the systemd-quoted path of the `fabric` binary,
+# optionally followed by global options such as --data-dir. Renderers:
+#   packaging/linux/install.sh   (user-local install, ~/.local/share/agent-fabric/fabric)
+#   scripts/build.py --deb       (Debian package, /usr/bin/fabric)
+#   scripts/install-service.py   (explicit --binary/--data-dir)
+#
+# Enable with: systemctl --user enable --now agent-fabric.service
+[Unit]
+Description=mcp2mcp background service
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=@FABRIC@ serve
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGINT
+
+[Install]
+WantedBy=default.target

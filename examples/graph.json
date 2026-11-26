@@ -1,0 +1,7 @@
+{
+  "name": "Research and review",
+  "nodes": [
+    {"id":"research","peer":"other","project":"demo","objective":"Inspect the project and propose a concrete implementation plan."},
+    {"id":"review","peer":"other","project":"demo","objective":"Review the dependency findings for missing requirements and risks.","requires":["research"]}
+  ]
+}

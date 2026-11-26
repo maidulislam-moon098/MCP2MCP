@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+
+<linearGradient id="warp" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="52"><stop offset="0" stop-color="#99f6e4"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+</defs>
+<rect x="72" y="72" width="880" height="880" rx="206" fill="#141517"/>
+<rect x="73" y="73" width="878" height="878" rx="205" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+<g transform="translate(512 512) scale(10) translate(-32 -32)" stroke-linecap="round" fill="none">
+<line x1="12" y1="24" x2="52" y2="24" stroke="#141517" stroke-width="13"/><line x1="12" y1="24" x2="52" y2="24" stroke="#f4f4f5" stroke-width="7"/>
+<line x1="24" y1="12" x2="24" y2="52" stroke="#141517" stroke-width="13"/><line x1="24" y1="12" x2="24" y2="52" stroke="url(#warp)" stroke-width="7"/>
+<line x1="12" y1="40" x2="52" y2="40" stroke="#141517" stroke-width="13"/><line x1="12" y1="40" x2="52" y2="40" stroke="#f4f4f5" stroke-width="7"/>
+<line x1="40" y1="12" x2="40" y2="52" stroke="#141517" stroke-width="13"/><line x1="40" y1="12" x2="40" y2="52" stroke="url(#warp)" stroke-width="7"/>
+<line x1="36" y1="24" x2="44" y2="24" stroke="#141517" stroke-width="13" stroke-linecap="butt"/><line x1="33" y1="24" x2="47" y2="24" stroke="#f4f4f5" stroke-width="7" stroke-linecap="butt"/>
+</g>
+</svg>

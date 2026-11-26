@@ -1,0 +1,54 @@
+[package]
+name = "agent-fabric"
+version = "0.6.0"
+edition = "2024"
+license = "MIT"
+description = "Durable, bidirectional collaboration between local coding agents"
+
+[[bin]]
+name = "fabric"
+path = "src/main.rs"
+
+[dependencies]
+mdns-sd = "0.13"
+if-addrs = "0.15"
+rcgen = "0.13"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+hyper-util = { version = "0.1", features = ["server-auto", "service", "tokio"] }
+tower = { version = "0.5", features = ["util"] }
+json5 = "0.4"
+anyhow = "1"
+axum = "0.8"
+clap = { version = "4", features = ["derive"] }
+futures = "0.3"
+blake3 = "1"
+spake2 = "0.4"
+libp2p-identity = { version = "0.2", features = ["ed25519", "peerid", "rand"] }
+base64 = "0.22"
+async-stream = "0.3"
+prost = "0.14"
+portable-pty = "0.9"
+libc = "0.2"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream"] }
+rmcp = { version = "3.4", features = ["server", "transport-io"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["codec", "rt"] }
+toml = "0.9"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false

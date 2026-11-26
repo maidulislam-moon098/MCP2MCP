@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSLocalNetworkUsageDescription</key><string>Find and connect to your other computers. Pairing and project access require your confirmation.</string>
+<key>NSBonjourServices</key><array><string>_fabric-pair._tcp</string></array>
+</dict></plist>

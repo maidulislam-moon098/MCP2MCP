@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "mcp2mcp",
+  "version": "0.6.0",
+  "identifier": "dev.agentfabric.desktop",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "mcp2mcp",
+        "width": 780,
+        "height": 560,
+        "minWidth": 620,
+        "minHeight": 460,
+        "titleBarStyle": "Overlay",
+        "hiddenTitle": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self'; script-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-src 'none'"
+    },
+    "macOSPrivateApi": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.png",
+      "icons/AgentFabric.icns"
+    ],
+    "category": "DeveloperTool",
+    "shortDescription": "Coding agents working together across computers",
+    "linux": {
+      "deb": {
+        "files": {
+          "/usr/bin/fabric": "../../dist/deb/fabric",
+          "/usr/lib/systemd/user/agent-fabric.service": "../../dist/deb/agent-fabric.service",
+          "/usr/share/icons/hicolor/scalable/apps/fabric-desktop.svg": "icons/icon.svg"
+        }
+      }
+    }
+  }
+}

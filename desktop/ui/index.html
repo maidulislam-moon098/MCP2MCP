@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>mcp2mcp</title>
+    <link rel="stylesheet" href="vendor/xterm.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="onboarding-mode booting">
+    <aside class="app-sidebar">
+      <div class="window-drag-bar" data-tauri-drag-region></div>
+      <div class="brand" data-tauri-drag-region>
+        <span class="logo" id="brand-mark"></span>
+        <span class="brand-text">mcp2mcp</span>
+      </div>
+
+      <nav id="nav" aria-label="Primary navigation"></nav>
+
+      <div class="sidebar-footer">
+        <div class="aside-bottom">
+          <span id="connection" class="dot">Starting…</span>
+          <span id="connection-state" class="connection-state">Connecting</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="app-canvas">
+      <header class="canvas-topbar" data-tauri-drag-region>
+        <div class="topbar-title" data-tauri-drag-region>
+          <span id="eyebrow" hidden></span>
+          <h1 id="title" data-tauri-drag-region>Workspace</h1>
+        </div>
+      </header>
+
+      <div id="notice" role="status" hidden></div>
+      <section id="content">
+        <div class="splash" aria-busy="true"><svg class="mark mark-intro" width="88" height="88" viewBox="0 0 64 64" role="img" aria-label="mcp2mcp"><defs><mask id="weave-splash-0" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><line class="cut t2" x1="24" y1="12" x2="24" y2="52" /><line class="cut t3" x1="12" y1="40" x2="52" y2="40" /><line class="cut t4" x1="40" y1="12" x2="40" y2="52" /></mask><mask id="weave-splash-1" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><line class="cut t3" x1="12" y1="40" x2="52" y2="40" /><line class="cut t4" x1="40" y1="12" x2="40" y2="52" /></mask><mask id="weave-splash-2" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><line class="cut t4" x1="40" y1="12" x2="40" y2="52" /></mask><mask id="weave-splash-3" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><rect width="64" height="64" fill="#fff"/><line class="cut over" x1="36" y1="24" x2="44" y2="24" /></mask></defs><g class="track"><line class="" x1="12" y1="24" x2="52" y2="24" /><line class="" x1="24" y1="12" x2="24" y2="52" /><line class="" x1="12" y1="40" x2="52" y2="40" /><line class="" x1="40" y1="12" x2="40" y2="52" /></g><g class="thread t1 weft" mask="url(#weave-splash-0)"><line class="ink" x1="12" y1="24" x2="52" y2="24" pathLength="100"/></g><g class="thread t2 warp" mask="url(#weave-splash-1)"><line class="ink" x1="24" y1="12" x2="24" y2="52" pathLength="100"/></g><g class="thread t3 weft" mask="url(#weave-splash-2)"><line class="ink" x1="12" y1="40" x2="52" y2="40" pathLength="100"/></g><g class="thread t4 warp" mask="url(#weave-splash-3)"><line class="ink" x1="40" y1="12" x2="40" y2="52" pathLength="100"/></g><g class="thread t1 weft over"><line class="ink" x1="33" y1="24" x2="47" y2="24" /></g></svg><span class="splash-word">mcp2mcp</span></div>
+      </section>
+    </main>
+
+    <dialog id="dialog">
+      <form id="dialog-form">
+        <div class="dialog-head">
+          <h2 id="dialog-title"></h2>
+        </div>
+        <div id="dialog-body"></div>
+        <footer>
+          <button type="button" id="cancel-dialog" class="quiet">Cancel</button>
+          <button type="submit" class="primary-btn">Save</button>
+        </footer>
+      </form>
+    </dialog>
+
+    <script src="vendor/xterm.js"></script>
+    <script src="vendor/addon-fit.js"></script>
+    <script src="app.js"></script>
+    <script src="terminal.js"></script>
+    <script src="activity.js"></script>
+    <script src="setup.js"></script>
+  </body>
+</html>

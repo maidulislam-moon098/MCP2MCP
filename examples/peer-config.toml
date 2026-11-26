@@ -1,0 +1,19 @@
+# Append to a device's initialized config.toml after replacing paths and identity.
+[[peers]]
+name = "other"
+id = "REPLACE_WITH_OTHER_DEVICE_PEER_ID"
+addresses = ["/ip4/192.168.1.50/udp/7800/quic-v1", "/ip4/192.168.1.50/tcp/7800"]
+allow_projects = ["demo"]
+allow_operations = ["tasks", "messages", "artifacts", "questions", "graphs", "handoff"]
+task_scope = []
+allow_approvals = false
+# expires_at = 1800000000
+
+[projects.demo]
+path = "/absolute/path/to/clean/repository"
+runtime = "codex" # or "opencode"
+writable = true
+approvals = false
+capabilities = ["rust", "review"]
+# executable = "/absolute/path/to/codex"
+# model = "your-configured-model" # OpenCode uses provider/model

@@ -1,0 +1,24 @@
+syntax = "proto3";
+package fabric.v1;
+
+// Corresponds to the prost-derived types in src/model.rs. Request-response
+// streams are framed with a four-byte big-endian length, capped at 2 MiB (control JSON <= 1 MiB, chunks <= 256 KiB).
+// Sender identity comes from the authenticated libp2p connection, not this body.
+message Envelope {
+  uint32 version = 1; // Must be 1.
+  string id = 2; // Message UUID, stable across retries.
+  string task_id = 3; // Task UUID.
+  string kind = 4; // submit, update, message, cancel.
+  string project = 5; // Local project alias; required for submit.
+  string text = 6; // UTF-8 objective/message/result, at most 64 KiB.
+  string state = 7; // Required for update.
+  string workspace = 8; // Executor-local path; display only, never access authority.
+  bytes data = 10; // Extension JSON metadata or chunk request.
+  string base_revision = 9; // Original Git base of an isolated workspace.
+}
+
+message Ack {
+  bytes data = 3; // Artifact chunk bytes on the artifact protocol.
+  bool accepted = 1; // Durable acceptance, not execution completion.
+  string error = 2; // Permanent rejection if accepted is false.
+}
