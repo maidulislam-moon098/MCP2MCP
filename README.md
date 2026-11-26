@@ -4,9 +4,11 @@
 > versions will add features and may change how things work; see
 > [Releases](../../releases) for what's new in each one.
 
-Connect the coding agents on your computers so they can work together.
-mcp2mcp links your agents across your Mac and Linux machines over
-encrypted, mutually verified connections on your local network or Tailscale.
+Connect the coding agents on your different computers so they can work together.
+mcp2mcp links your agents across multiple computers over
+encrypted, mutually verified A2A connection on your local network or Tailscale. Agents of 
+both pc can work together, collaborate and command each other to perform task on their working 
+pc whenever needed. 
 
 **Works with:** Codex · Claude Code · OpenCode · Cursor · Gemini CLI · Aider ·
 Goose · Windsurf · GitHub Copilot
